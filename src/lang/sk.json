@@ -1658,5 +1658,17 @@
     "ntpStratumThreshold": "Prahová hodnota Stratum",
     "ntpDispersionThresholdHelp": "Označte ako nefunkčné, ak koreňovej disperzie presiahne túto hodnotu. Koreňová disperzia udáva presnosť hodín servera.",
     "ntpStratumThresholdHelp": "Označiť ako „nefunguje“, ak je hodnota stratum rovná alebo vyššia ako táto hodnota. Stratum udáva kvalitu časového zdroja (1 = GPS/atómové hodiny, 16 = nesynchronizované).",
-    "ntpOffsetThresholdHelp": "Označiť ako nefunkčné, ak časový posun prekročí túto hodnotu v milisekundách."
+    "ntpOffsetThresholdHelp": "Označiť ako nefunkčné, ak časový posun prekročí túto hodnotu v milisekundách.",
+    "openwaChatId": "ID konverzácie (telefónne číslo / ID kontaktu / ID skupiny)",
+    "wayToGetOpenwaApiUrl": "URL adresa vašej inštancie OpenWA.",
+    "wayToGetOpenwaApiKey": "API kľúč používaný pre vašu inštanciu OpenWA.",
+    "wayToGetOpenwaSession": "ID relácie, ktoré OpenWA používa na odosielanie oznámení.",
+    "openwaSession": "Relácia",
+    "turbosmtpConsumerKey": "Kľúč spotrebiteľa",
+    "turbosmtpConsumerSecret": "Tajný kľúč spotrebiteľa",
+    "openwaCustomMessageTitle": "Vlastná správa (voliteľné)",
+    "openwaCustomMessageDesc": "Nechajte prázdne, ak chcete použiť predvolenú správu.",
+    "wayToWriteOpenwaChatId": "Telefónne číslo s medzinárodnou predvoľbou, avšak bez znamienka plus na začiatku ({0}), ID kontaktu ({1}) alebo ID skupiny ({2}). Správu môžete odoslať na viacero ID konverzácií, pričom ich oddeľte čiarkami.",
+    "Pinglet Topic URL": "URL adresa témy",
+    "pingletTopicUrlDescription": "URL adresa témy Pinglet, na ktorú sa majú odosielať upozornenia, napr. https://app.pinglet.co.uk/your-namespace/alerts. Ak téma ešte neexistuje, vytvorí sa pri prvom zverejnení."
 }
