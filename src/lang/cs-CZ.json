@@ -1656,5 +1656,7 @@
     "ntpOffsetThresholdHelp": "Označit jako dole, pokud časový posun překročí tuto hodnotu v milisekundách.",
     "ntpDispersionThreshold": "Prahová hodnota rozptylu root (ms)",
     "ntpStratumThresholdHelp": "Označte jako „dole“, pokud je hodnota stratum rovna této hodnotě nebo vyšší. Stratum udává kvalitu časového zdroje (1 = GPS/atomové hodiny, 16 = nesynchronizováno).",
-    "ntpDispersionThresholdHelp": "Označte jako dole, pokud rozptyl root času překročí tuto hodnotu. Rozptyl udává přesnost hodin serveru."
+    "ntpDispersionThresholdHelp": "Označte jako dole, pokud rozptyl root času překročí tuto hodnotu. Rozptyl udává přesnost hodin serveru.",
+    "Pinglet Topic URL": "URL tématu",
+    "pingletTopicUrlDescription": "URL pro publikování tématu Pinglet, na které se mají odesílat upozornění, např. https://app.pinglet.co.uk/your-namespace/alerts. Pokud téma ještě neexistuje, vytvoří se při prvním publikování."
 }
