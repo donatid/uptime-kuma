@@ -1667,5 +1667,17 @@
     "plivoAnswerUrlHelptext": "URL que retorna XML do Plivo para a chamada. O texto do alerta é anexado como um parâmetro de consulta `?message=`, permitindo que seu endpoint retorne, por exemplo: `<Response><Speak>{message}</Speak></Response>`.",
     "ntpThresholdsTitle": "Limiares de NTP",
     "ntpStratumThresholdHelp": "Marque como down se o stratum for igual ou superior a este valor. O stratum indica a qualidade da fonte de tempo (1 = GPS/relógio atômico, 16 = não sincronizado).",
-    "ntpDispersionThresholdHelp": "Marque como down se a dispersão da raiz exceder este valor. A dispersão indica a precisão do relógio do servidor."
+    "ntpDispersionThresholdHelp": "Marque como down se a dispersão da raiz exceder este valor. A dispersão indica a precisão do relógio do servidor.",
+    "openwaChatId": "ID do Chat (Número de Telefone / ID de Contato / ID de Grupo)",
+    "wayToGetOpenwaApiUrl": "A URL da sua instância do OpenWA.",
+    "wayToGetOpenwaApiKey": "Chave de API usada para sua instância do OpenWA.",
+    "openwaSession": "Sessão",
+    "openwaCustomMessageTitle": "Mensagem personalizada (opcional)",
+    "openwaCustomMessageDesc": "Deixe em branco para usar a mensagem padrão.",
+    "wayToGetOpenwaSession": "ID de sessão usado pelo OpenWA para enviar notificações.",
+    "wayToWriteOpenwaChatId": "O número de telefone com o prefixo internacional, mas sem o sinal de mais no início ({0}), o ID do contato ({1}) ou o ID do grupo ({2}). Você pode enviar para vários IDs de chat separando-os por vírgulas.",
+    "turbosmtpConsumerKey": "Chave do Consumidor",
+    "turbosmtpConsumerSecret": "Segredo do Consumidor",
+    "Pinglet Topic URL": "URL do tópico",
+    "pingletTopicUrlDescription": "A URL de publicação do tópico do Pinglet para o qual os alertas serão enviados (por exemplo, https://app.pinglet.co.uk/your-namespace/alerts). O tópico é criado na primeira publicação, caso ainda não exista."
 }
