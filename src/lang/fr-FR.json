@@ -1700,5 +1700,7 @@
     "ntpDispersionThreshold": "Seuil de dispersion des racines (ms",
     "ntpDispersionThresholdHelp": "Marquez comme hors ligne si la dispersion racine dépasse cette valeur. La dispersion indique la précision de l’horloge du serveur.",
     "ntpThresholdsTitle": "Seuils NTP",
-    "ntpStratumThresholdHelp": "Marquez comme bas si la strate est à cette valeur ou supérieure. La strate indique la qualité de la source de temps (1=GPS/horloge atomique, 16=non synchronisé)."
+    "ntpStratumThresholdHelp": "Marquez comme bas si la strate est à cette valeur ou supérieure. La strate indique la qualité de la source de temps (1=GPS/horloge atomique, 16=non synchronisé).",
+    "pingletTopicUrlDescription": "L’URL de publication de la rubrique Pinglet à laquelle envoyer des alertes, par exemple https://app.pinglet.co.uk/your-namespace/alerts. La rubrique est créée lors de sa première publication si elle n’existe pas encore.",
+    "Pinglet Topic URL": "URL de rubrique"
 }
